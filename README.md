@@ -4,7 +4,10 @@ Sistema para loja com PDV, caixa, estoque, crediário e financeiro. Funciona sem
 
 ## Baixar
 
-Baixe o instalador mais recente em **[Releases](../../releases/latest)** → `EasyStock-Setup-<versão>.exe`.
+Baixe o instalador mais recente em **[Releases](../../releases/latest)**:
+
+- **Windows 10 ou 11 (64 bits):** `EasyStock-Setup-<versão>.exe`
+- **Windows 7, 8 ou 8.1 (32 ou 64 bits):** `EasyStock-Setup-<versão>-Windows7-8.exe`
 
 ## Instalar
 
@@ -18,8 +21,8 @@ Baixe o instalador mais recente em **[Releases](../../releases/latest)** → `Ea
 
 ## Requisitos
 
-- Windows 10 ou 11, 64 bits
-- 4 GB de memória e 500 MB livres no disco
+- Windows 7, 8, 8.1, 10 ou 11 (no 7 e no 8, 32 ou 64 bits)
+- 2 GB de memória (o EasyStock usa uns 300 MB) e 500 MB livres no disco
 
 ## Importante
 
